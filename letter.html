@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Letter for You | 2027</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="letter-page">
+    <section class="envelope-section" aria-labelledby="letter-title">
+      <p class="eyebrow">01 / A LITTLE LETTER FOR YOU</p>
+      <h1 id="letter-title">A Letter<br>for My Dearest<span></span></h1>
+      <p class="subtitle" id="envelope-hint">Open the story bby ♡</p>
+      <button class="envelope-button" id="envelope" type="button" aria-expanded="false" aria-controls="letter-content">
+        <span class="envelope" aria-hidden="true"><span class="envelope-paper">my lovely sahiraa♡</span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="seal">♥</span></span>
+        <span class="envelope-label">Open the envelope</span>
+      </button>
+    </section>
+
+    <div id="letter-content" hidden>
+      <section class="paper reveal" id="letter" tabindex="-1" aria-labelledby="message-title">
+        <p class="eyebrow">FOR YOU MY LOVEE ♡</p>
+        <h2 id="message-title">Alooooooww sayaaaaanggkuuuuuu 🤍</h2>
+        <p>
+          Wiii wiiii, udaaaah ganti tahun ajaa yaaahhhh 🥺✨
+          Nggak kerasaaa, udah satu tahun yaahhh.
+        </p>
+        <p>
+          sayaaaaangg makasiii yaaaa sayangg udaaa mauuu bertahannn sampaiii titikkkkk iniiiii 🥹🤍, maaauu teruss nerimaaa auu dengaan segalaaa kekurangaan nyaa akuuhh 🥺💕, sampeee tak terasaaa sebentar lagi tahun berganti menjadi 2027 🎆✨, akuuu ngaa akaan bilaang satu tahun ini adalaah tahun yang singkaat, ataau tahuun yang sempurnaa, aku jugaa sadaaar dalam kurun satuu tahun ini ada banyaaak bangeet bikin sayaaang sediii, kecewaaa, ataaau bahkaaan sampee nangiss         </p>
+        <p>
+          akuuuu harapppp dii tahunnn yaaangg baruuuu iniii, gaadaaa haal haal buruuk yang terjadi lagi yaaah seperti dluuuu 🥺🤍, kalaaaau boleeeh akuuu haraaap ditahunn baruuu iniii kitaaa selaluuu bersamaaa terusss yaww sayaaaaaangggkuuuu 🫂💕, anddd makasiii banyaaaak yaaa udaaa selalu nyempetin waktuu buattt akuu 🥹, maafff klauuu barengg akuuu gaaa seseruuu ituu ☹️, akuuuu senenggg bangeeeet bisaaa adaa waktuuuu samaaaaa kmuuu sayaaaang nyaa akuuuh 🥺💗, sesenanggg ituuuu akuuu pas samaaa kmuhh sayaaaanggkuu 😖💕, akuuu selaluu sehappyyy ituuu sayaaaanggg samaaaaa kmuuuuu 🥹🫶🏻, kaaaau boleeee akuuuu mauuuu samaaaaa kmuuuu selamanyaaa yaa sayangggg 🤍♾️
+        </p>
+        <p>makasiii yaaa sayaaaangg udaaahh maau jadii bagiannn dari hariii hariikuuu 🥹💕, udaaaaah bikin hari hari aku jauh lebih berarti 🤍, maafff jikaa akuuu banyaaa salahhnyaaa yaaa sayaaaangg ☹️, akuuuu mintaaa maafff bangeeeet yaa bby 🥺🫂, smogaaa ditahunn yanggg baruuu inii, kitaaa bisaa lebihh saling mememahami, saling menjagaa persaann, dann bisaaa menciptakan banyakkk cerita ceritaaa indahhh samaa kmuuu yaa sayaaaangg 🥹📖💕, semogaaa kmuuu selaluuu dikelilingi hal yang bikin kamu bahagiaaa yaaaa sayangggg 🤍✨, sehttt sehattt terusss cweee kesayangan nyaaa akuuhh 🥺💗</p>
+        <p> loveee youuu so much kesayangaaan akuhh, my lovely sahraa 💕💕💕🫶🏻</p>
+        <p class="signature">For You My Loveeee<br>Sahiraa♡</p>
+      </section>
+
+      <section class="memories reveal" aria-labelledby="memory-title">
+        <p class="eyebrow">02 / OUR LITTLE MEMORIES</p>
+        <h2 id="memory-title">Momen kecil kita<span>.</span></h2>
+        <p class="subtitle">Semoga tahun depan ada lebih banyak kenangan seperti ini.</p>
+        <figure class="photo-card">
+          <!-- GANTI src dengan nama file fotomu di assets/images/ -->
+          <div class="photo-placeholder" id="photo-placeholder" aria-hidden="true"><span>♡</span><p>Tempat foto kita</p></div>
+          <img id="memory-photo" src="assets/images/our picture.jpg" alt="Kenangan kita bersama" hidden>
+          <figcaption>Our first and only picture together♡</figcaption>
+        </figure>
+      </section>
+
+      <section class="music-section reveal" aria-labelledby="music-title">
+        <p class="eyebrow">03 / A SONG FOR YOU</p>
+        <h2 id="music-title">a little sountrack for us<span>.</span></h2>
+        <p class="subtitle">putar lagunya sambil mengingat kebersamaan kita yaahh 🎧</p>
+        <div class="music-card">
+          <div class="album-art" aria-hidden="true">♫</div>
+          <div class="track-info"><strong id="song-title">Tulus</strong><span id="song-artist">For youu, my lovee</span></div>
+          <audio id="song" controls preload="none" aria-label="Putar lagu untuk kamu"><source src="assets/audio/tulus.mp3" type="audio/mpeg">Browser kamu tidak mendukung pemutar audio.</audio>
+          <p class="audio-note" id="audio-note">click button play sayaaaanggg.</p>
+        </div>
+      </section>
+
+      <section class="ending reveal">
+        <span class="ending-heart">♡</span>
+        <h2>Happy New Year<br>2027, sayang<span>!</span></h2>
+        <p>Semogaa ditahun yang baru ini sayaaang selaluu ditemani kebahgaiaan yahh.</p>
+        <a class="back-link" href="index.html">← Kembali ke awal</a>
+      </section>
+    </div>
+  </main>
+  <footer>Made with love for you♡</footer>
+</body>
+</html>
